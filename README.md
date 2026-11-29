@@ -1,4 +1,5 @@
-- 👋 Hi, I’m @amarthi
+- 👋 Hi, I’m Amar
+- :kidney: 
 - 👀 I’m interested in the epidemiology of renal disease, pharmacoepidemiology and epidemiological methods with a focus on causal inference.
 
 
