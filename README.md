@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Amar
-- :kidney: 
-- 👀 I’m interested in the epidemiology of renal disease, pharmacoepidemiology and epidemiological methods with a focus on causal inference.
+- 🫘 I'm a Nephrology/Renal registrar (US: read fellow) from the UK currently doing a PhD in epidemiology at the University of North Carolina at Chapel Hill
+- 👀 I’m interested in kidney disease, pharmacoepidemiology, combining information from trials and observational studies and epidemiological methods with a focus on causal inference.
 
 
 <!---
